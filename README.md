@@ -1,4 +1,4 @@
-# MySQL XAMPP Auto Backup Script
+# Mote - MySQL XAMPP Auto Backup Script
 
 This project provides a simple Windows batch script that allows you to:
 

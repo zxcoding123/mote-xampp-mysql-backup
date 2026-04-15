@@ -1,3 +1,5 @@
+:: --- MOTE START ---
+
 @echo off
 setlocal enabledelayedexpansion
 
